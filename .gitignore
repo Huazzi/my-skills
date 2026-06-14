@@ -1,0 +1,43 @@
+# === 密钥文件（绝不提交） ===
+settings.local.json
+mcp.local.json
+*.local.json
+*.local.md
+.credentials.json
+
+# === 备份文件（可能含密钥） ===
+*.bak.*
+
+# === 运行时缓存 ===
+cache/
+debug/
+downloads/
+paste-cache/
+file-history/
+shell-snapshots/
+session-env/
+sessions/
+backups/
+.last-cleanup
+
+# === 插件：只保留 marketplace 定义和 manifest，其余忽略 ===
+plugins/cache/
+plugins/data/
+plugins/marketplaces/
+plugins/claude-hud/
+plugins/*/
+plugin-catalog-cache.json
+
+# === 会话 & 历史 ===
+history.jsonl
+tasks/
+plans/
+telemetry/
+mcp-needs-auth-cache.json
+
+# === 项目关联（运行时自动生成） ===
+projects/
+
+# === OS 文件 ===
+.DS_Store
+Thumbs.db

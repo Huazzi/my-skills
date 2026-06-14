@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "plugins": {
+    "andrej-karpathy-skills@karpathy-skills": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/karpathy-skills/andrej-karpathy-skills/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-03T09:56:33.457Z",
+        "lastUpdated": "2026-06-03T09:56:33.457Z",
+        "gitCommitSha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/frontend-design/unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-01T09:15:53.325Z",
+        "lastUpdated": "2026-05-01T09:15:53.325Z"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/context7/unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-01T09:15:57.786Z",
+        "lastUpdated": "2026-05-01T09:15:57.786Z"
+      }
+    ],
+    "claude-mem@thedotmack": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/thedotmack/claude-mem/12.3.8",
+        "version": "12.3.8",
+        "installedAt": "2026-05-01T09:17:22.548Z",
+        "lastUpdated": "2026-05-01T09:17:22.548Z",
+        "gitCommitSha": "49ab404c083b3a5c51a2e810912c63f512364ff3"
+      }
+    ],
+    "skill-creator@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/skill-creator/unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-01T09:16:08.296Z",
+        "lastUpdated": "2026-05-01T09:16:08.296Z"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/code-review/unknown",
+        "version": "unknown",
+        "installedAt": "2026-04-30T16:45:23.999Z",
+        "lastUpdated": "2026-04-30T16:45:23.999Z"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/code-simplifier/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-02T05:05:21.843Z",
+        "lastUpdated": "2026-06-02T05:05:21.843Z"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/playwright/unknown",
+        "version": "unknown",
+        "installedAt": "2026-05-01T09:18:43.518Z",
+        "lastUpdated": "2026-05-01T09:18:43.518Z"
+      }
+    ],
+    "planning-with-files@planning-with-files": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/planning-with-files/planning-with-files/2.36.3",
+        "version": "2.36.3",
+        "installedAt": "2026-06-03T09:57:52.885Z",
+        "lastUpdated": "2026-06-03T09:57:52.885Z",
+        "gitCommitSha": "a3e52a16d7c7212fcef978528a713eacefacc0c3"
+      }
+    ],
+    "tavily@tavily-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/tavily-plugins/tavily/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-03T09:57:37.563Z",
+        "lastUpdated": "2026-06-03T09:57:37.563Z",
+        "gitCommitSha": "a0fe267bf6bebb71f9e20d6b4ed8afa1251d29c6"
+      }
+    ],
+    "ui-ux-pro-max@ui-ux-pro-max-skill": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.5.0",
+        "version": "2.5.0",
+        "installedAt": "2026-06-03T09:58:09.561Z",
+        "lastUpdated": "2026-06-03T09:58:09.561Z",
+        "gitCommitSha": "b7e3af80f6e331f6fb456667b82b12cade7c9d35"
+      }
+    ],
+    "claude-md-management@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/claude-md-management/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-05-08T13:47:34.345Z",
+        "lastUpdated": "2026-05-08T13:47:34.345Z"
+      }
+    ],
+    "claude-hud@claude-hud": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-hud/claude-hud/0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-06-03T10:16:17.685Z",
+        "lastUpdated": "2026-06-03T10:16:17.685Z",
+        "gitCommitSha": "b293c9f2cfb50b8dc51dc9d450425f396bae0b40"
+      }
+    ],
+    "chrome-devtools-mcp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/chrome-devtools-mcp/1.0.1",
+        "version": "1.0.1",
+        "installedAt": "2026-06-04T08:39:35.328Z",
+        "lastUpdated": "2026-06-04T08:39:35.328Z",
+        "gitCommitSha": "32dc50d59bdb87242c67391ddc755368ebe77104"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/feature-dev/unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-14T09:52:59.066Z",
+        "lastUpdated": "2026-06-14T09:52:59.066Z"
+      }
+    ],
+    "security-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/home/zzhua/.claude/plugins/cache/claude-plugins-official/security-guidance/unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-14T09:53:28.105Z",
+        "lastUpdated": "2026-06-14T09:53:28.105Z"
+      }
+    ]
+  }
+}
